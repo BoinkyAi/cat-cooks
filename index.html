@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Cat Cooks — every recipe from catcooks.tumblr.com</title>
+<meta name="description" content="Every recipe from the Cat Cooks kitchen blog, sortable and searchable by title, ingredient and cuisine.">
+<meta name="color-scheme" content="light">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to recipes</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <div class="brand">
+      <span class="brand-mark" aria-hidden="true">🍳</span>
+      <div class="brand-text">
+        <h1 class="site-title">Cat Cooks</h1>
+        <p class="site-sub">Every recipe from catcooks.tumblr.com — sortable and searchable</p>
+      </div>
+    </div>
+    <div class="site-actions">
+      <a class="btn btn--ghost" href="archive.html">Recipe archive</a>
+      <p class="updated" id="updated" hidden></p>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+  <div class="wrap">
+
+    <section class="controls" aria-label="Search and filter recipes">
+
+      <div class="controls-row controls-row--top">
+        <div class="field field--search">
+          <span class="field-icon" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+              <circle cx="11" cy="11" r="7"></circle>
+              <line x1="16.5" y1="16.5" x2="21" y2="21"></line>
+            </svg>
+          </span>
+          <label class="sr-only" for="search-input">Search recipes by title or ingredient</label>
+          <input id="search-input" class="input" type="search" autocomplete="off"
+                 placeholder="Search by title or ingredient — try “garlic”">
+        </div>
+
+        <div class="field field--ingredients" id="ingredient-field">
+          <button id="ingredient-toggle" class="btn btn--ghost" type="button"
+                  aria-expanded="false" aria-controls="ingredient-panel">
+            <span>Ingredients</span>
+            <span class="pill" id="ingredient-count" hidden></span>
+            <span class="caret" aria-hidden="true">▾</span>
+          </button>
+
+          <div id="ingredient-panel" class="panel" hidden>
+            <label class="sr-only" for="ingredient-search">Filter the ingredient list</label>
+            <input id="ingredient-search" class="input input--sm" type="search" autocomplete="off"
+                   placeholder="Filter ingredients…">
+            <p class="panel-note">Pick several — a recipe must contain <strong>all</strong> of them.</p>
+            <div id="ingredient-list" class="chips chips--scroll"></div>
+            <p id="ingredient-hint" class="panel-hint" hidden></p>
+            <div class="panel-foot">
+              <button id="ingredient-clear" class="btn btn--link" type="button">Clear ingredients</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="field field--sort">
+          <label class="sr-only" for="sort-select">Sort recipes</label>
+          <select id="sort-select" class="input select">
+            <option value="newest">Newest first</option>
+            <option value="oldest">Oldest first</option>
+            <option value="az">A–Z</option>
+            <option value="za">Z–A</option>
+          </select>
+        </div>
+      </div>
+
+      <div id="ingredient-selected" class="tags" hidden></div>
+
+      <div class="controls-row controls-row--chips">
+        <h2 class="sr-only">Categories</h2>
+        <div id="category-chips" class="chips"></div>
+      </div>
+
+    </section>
+
+    <div class="status-bar">
+      <p id="result-count" class="result-count" role="status" aria-live="polite">Loading recipes…</p>
+      <button id="clear-filters" class="btn btn--link" type="button" hidden>Clear filters</button>
+    </div>
+
+    <div id="grid" class="grid"></div>
+
+    <div id="empty-state" class="state" hidden>
+      <p class="state-emoji" aria-hidden="true">🍋</p>
+      <p class="state-title">No recipes match — try clearing a filter</p>
+      <p class="state-sub">Different words, fewer ingredients, or start over.</p>
+      <button id="empty-clear" class="btn btn--primary" type="button">Clear filters</button>
+    </div>
+
+    <div id="error-state" class="state state--error" hidden>
+      <p class="state-emoji" aria-hidden="true">🥄</p>
+      <p class="state-title">Recipes are not loading</p>
+      <p class="state-sub" id="error-message"></p>
+    </div>
+
+  </div>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <p>Recipes from catcooks.tumblr.com · <a href="archive.html">Browse the archive</a></p>
+  </div>
+</footer>
+
+<div id="modal" class="modal-backdrop" hidden>
+  <div id="modal-dialog" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+    <button id="modal-close" class="modal-close" type="button" aria-label="Close recipe">
+      <span aria-hidden="true">×</span>
+    </button>
+    <div id="modal-body" class="modal-body"></div>
+  </div>
+</div>
+
+<!-- Recipe data, embedded as JavaScript so the page also works when this folder
+     is opened straight off disk (file://), where browsers block loading the
+     .json file. Must load BEFORE app.js. -->
+<script src="recipes-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
