@@ -93,8 +93,6 @@
     "Chinese"
    ],
    "ingredients_display": [
-    "8 Korean green chili peppers, cut into 2-inch pieces",
-    "Pinch of salt",
     "1 tbsp neutral oil",
     "8 oz pork shoulder, thinly sliced",
     "1/4 tsp white pepper powder",
@@ -103,6 +101,7 @@
     "1 tbsp soy sauce",
     "1/2 tsp sugar",
     "1 tbsp Shaoxing wine",
+    "8 Korean green chili peppers, cut into 2-inch pieces",
     "1/4 oz dried wood ear mushrooms, soaked 30 minutes and torn"
    ],
    "ingredients_key": [
@@ -116,13 +115,12 @@
     "wine"
    ],
    "instructions": [
-    "Heat a dry wok over medium-high heat. Add the peppers and salt and press them against the wok, turning, until blistered in spots, 2 to 3 minutes. Set aside.",
-    "Add the oil, turn the heat to high, and stir-fry the pork until lightly browned and fragrant, 3 to 4 minutes.",
+    "Heat the oil in a wok over high heat. Stir-fry the pork until lightly browned and fragrant, 3 to 4 minutes.",
     "Add the white pepper and stir-fry 30 seconds.",
     "Add the black beans and garlic and stir-fry 30 seconds.",
     "Add the soy sauce and sugar and toss to coat.",
     "Add the Shaoxing wine and stir.",
-    "Return the peppers to the wok, add the wood ear, and stir-fry 1 to 2 minutes. Serve with rice."
+    "Add the peppers and wood ear and stir-fry until the peppers are crisp-tender, 2 to 3 minutes. Serve with rice."
    ],
    "photos": [
     "images/stir-fried-peppers-and-pork-1.jpg"
