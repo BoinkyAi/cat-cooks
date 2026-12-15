@@ -298,6 +298,24 @@ function choosePhoto(recipe) {
 }
 
 /**
+ * Front-page photo grid. Square thumbnails are made at build time by
+ * make-thumbs.py as images/thumbs/<id>.jpg; a tile falls back to the full
+ * image if its thumb is missing.
+ */
+function thumbPath(recipe) {
+  var id = (recipe && typeof recipe.id === 'string') ? recipe.id.trim() : '';
+  return id ? 'images/thumbs/' + id + '.jpg' : '';
+}
+
+/** Every recipe with a picture (own or suggested), newest first. */
+function photoGridRecipes(recipes) {
+  var list = (Array.isArray(recipes) ? recipes : []).filter(function (r) {
+    return r && typeof r === 'object' && thumbPath(r) && choosePhoto(r).kind !== 'placeholder';
+  });
+  return sortRecipes(list, 'newest');
+}
+
+/**
  * Alt text for a recipe image. Prefixed rather than bare, because some real
  * post titles are a single short word ("bao") and a bare title does not read
  * as a description on its own.
@@ -476,6 +494,8 @@ if (typeof module !== 'undefined' && module.exports) {
     orderCategoryFacets: orderCategoryFacets,
     deriveIngredients: deriveIngredients,
     choosePhoto: choosePhoto,
+    thumbPath: thumbPath,
+    photoGridRecipes: photoGridRecipes,
     photoAltText: photoAltText,
     compareByIdAsc: compareByIdAsc,
     compareByTitleAsc: compareByTitleAsc,
@@ -576,6 +596,44 @@ if (typeof document !== 'undefined') (function () {
       wrap.appendChild(el('span', { class: 'media-badge', text: 'suggested photo' }));
     }
     return wrap;
+  }
+
+  /* ------------------------- front-page photo grid ----------------------- */
+
+  function buildPhotoTile(recipe) {
+    var title = recipe.title || 'Untitled recipe';
+    var full = choosePhoto(recipe).src;
+    var tile = el('button', {
+      class: 'pg-tile',
+      type: 'button',
+      title: title,
+      'aria-label': 'Open recipe: ' + title
+    });
+    var img = el('img', {
+      class: 'pg-img',
+      src: thumbPath(recipe),
+      alt: '',
+      loading: 'lazy',
+      decoding: 'async'
+    });
+    // Missing thumb -> the full photo; that missing too -> placeholder art.
+    img.addEventListener('error', function onError() {
+      if (full && img.getAttribute('src') !== full) { img.setAttribute('src', full); return; }
+      img.removeEventListener('error', onError);
+      if (img.parentNode === tile) tile.replaceChild(buildPlaceholder(recipe), img);
+    });
+    tile.appendChild(img);
+    tile.appendChild(el('span', { class: 'pg-cap', 'aria-hidden': 'true', text: title }));
+    tile.addEventListener('click', function () { openModal(recipe, tile); });
+    return tile;
+  }
+
+  function renderPhotoGrid() {
+    if (!dom.photoGrid) return;
+    clear(dom.photoGrid);
+    var list = photoGridRecipes(allRecipes);
+    list.forEach(function (r) { dom.photoGrid.appendChild(buildPhotoTile(r)); });
+    dom.photoGrid.hidden = list.length === 0;
   }
 
   /* -------------------------------- cards -------------------------------- */
@@ -1050,6 +1108,7 @@ if (typeof document !== 'undefined') (function () {
       dom.updated.hidden = false;
     }
     clear(dom.grid);
+    renderPhotoGrid();
     render();
     openFromHash();          // honour "index.html#<id>" from archive.html
   }
@@ -1109,6 +1168,7 @@ if (typeof document !== 'undefined') (function () {
       resultCount: document.getElementById('result-count'),
       clearFilters: document.getElementById('clear-filters'),
       grid: document.getElementById('grid'),
+      photoGrid: document.getElementById('photo-grid'),
       emptyState: document.getElementById('empty-state'),
       emptyClear: document.getElementById('empty-clear'),
       errorState: document.getElementById('error-state'),
