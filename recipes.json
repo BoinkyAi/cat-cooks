@@ -15,6 +15,78 @@
  },
  "recipes": [
   {
+   "id": "caneles-with-brandy-and-grand-marnier",
+   "title": "Canelés with Brandy and Grand Marnier",
+   "url": "https://www.reddit.com/r/Baking/comments/1fntt3s/after_years_of_trial_and_error_i_finally_perfect/lol1yow/",
+   "date": "2026-12-15",
+   "categories": [
+    "Dessert",
+    "Baking"
+   ],
+   "ingredients_display": [
+    "500 g whole milk",
+    "1 vanilla bean pod (I'll use 2 if the vanilla pod isn't very plump)",
+    "1 egg + 3 egg yolks",
+    "30 g cold butter",
+    "125 g all-purpose flour",
+    "225 g sugar",
+    "25 g brandy",
+    "25 g Grand Marnier",
+    "For the beeswax mixture:",
+    "40 g beeswax",
+    "60 g butter"
+   ],
+   "ingredients_key": [
+    "butter",
+    "egg",
+    "milk",
+    "flour",
+    "vanilla"
+   ],
+   "instructions": [
+    "Scrape seeds out of vanilla beans and add them and the pods to a sauce pan along with your milk. Bring to a boil over medium heat, stirring occasionally to prevent milk scalding on the bottom of the pan. Once boiled, kill heat and add your 30g of cold butter. With a thermometer, check the temperature of the milk. You want it to reach 185 degrees F.",
+    "While that's coming to a boil, in one bowl mix your flour and sugar, and in another large bowl beat your eggs and egg yolks.",
+    "Once your vanilla-infused milk reaches 185 degrees F, temper the egg mixture with the milk before combining all of the milk with your egg mixture in the large bowl.",
+    "Slowly pour in your flour/sugar mixture to the tempered egg/milk mixture. Add your alcohol and whisk until just barely combined.",
+    "Set aside for at least 12 hours in a container in the fridge. You should have about 1 quart of batter.",
+    "Important: Before baking, your canele batter needs to be room temperature. Remove the batter from the fridge and let sit at room temperature for at least 2 hours.",
+    "Preheat the oven to 450 degrees F. Position a pizza stone on the bottom rack of your oven. Place your molds onto a sheet pan and place them in the oven to preheat.",
+    "In a sauce pan, combine your beeswax with 60g of butter. Melt over medium heat, then reduce the heat to low when it's done.",
+    "Removing one mold from the oven at a time, pour the beeswax mixture into the mold all the way to the top. Pour the beeswax mixture from the mold back into the saucepan. Set that mold aside. Repeat this for all the molds. Note: Continually swirl the beeswax mixture so the butter and beeswax don't separate. Avoid using utensils here, as they'll be a pain to clean.",
+    "Then turn the heat off on the beeswax mixture entirely. Repeat the exact same process as the previous step, pouring wax into a mold and returning excess wax into the sauce pan. You want all of the molds to be nice and evenly coated, though some variation is totally fine.",
+    "Strain the batter and remove the used vanilla bean pods (clean them, let them dry in a paper towel overnight, and add them to your sugar container).",
+    "Give the batter a slow stir with a spoon. Do NOT whisk. We want to avoid incorporating air into the batter.",
+    "Pour the batter into your prepared molds. Place the molds onto a baking sheet, and then directly onto the pizza stone.",
+    "Bake them at 450 degrees F for 15 minutes.",
+    "After this time, reduce the temperature to 425 degrees F and bake for another 60-75 minutes. Make sure they're the appropriate dark brown color on top.",
+    "Note: If your canele are ballooning out of their molds (rising out vertically is fine, but ballooning out over the sides is what you want to avoid) you can take those out of the oven and let them settle back into the molds. If they settle at an angle, give them a gentle tap against the counter to get them back down into the mold properly. Return them to the oven.",
+    "Remove molds from oven and let rest for 5 minutes. With some force, hit the molds against the counter to release the canele. Let them rest on a wire rack for several hours so they don't get too chewy.",
+    "Note: If you remove a canele and it's paler than you wanted, just put it back into the mold and back into the oven at 450 degrees F for another 10-15 minutes."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/caneles-with-brandy-and-grand-marnier.jpg",
+    "credit": "City Foodsters / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:23-_Canel%C3%A9s_de_Bordeaux.jpg",
+    "license": "CC BY 2.0"
+   },
+   "source": {
+    "name": "r/Baking",
+    "author": "NetParking1057",
+    "url": "https://www.reddit.com/r/Baking/comments/1fntt3s/after_years_of_trial_and_error_i_finally_perfect/lol1yow/"
+   },
+   "details": [
+    "Makes 12",
+    "Chill 12 hr",
+    "Bake 75 to 90 min"
+   ],
+   "notes": [
+    "Special tools: 12 copper canele molds, pizza stone, thermometer, heat proof/grill gloves for holding the hot canele molds, wire rack, beeswax.",
+    "Tip: Easy way to clean beeswax from your saucepan, while it's still melted and hot pour it into the garbage, then wipe the pan with paper towels. Do not use utensils to mix the beeswax, and don't use water to clean the pan before wiping it down. You'll just end up with clumped on wax that will be a huge pain to clean."
+   ],
+   "manual": true
+  },
+  {
    "id": "caneles-de-bordeaux",
    "title": "Canelés de Bordeaux",
    "url": "https://tasteofartisan.com/canele/",
