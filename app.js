@@ -28,6 +28,17 @@ function normalizeText(value) {
 }
 
 /**
+ * normalizeText + accents stripped, for the search box only, so "canele"
+ * finds "Canelés" and "creme" finds "Crème". Facet keys and ids keep using
+ * normalizeText, so no label or link changes meaning.
+ */
+function foldText(value) {
+  var s = normalizeText(value);
+  if (typeof s.normalize !== 'function') return s;
+  return s.normalize('NFD').replace(/[̀-ͯ]/g, '');
+}
+
+/**
  * Make any data-supplied path safe for a random-subpath deployment:
  * strips leading "./" and any leading "/" so "images/x.jpg" resolves against
  * the current directory instead of the server root. Absolute URLs and data:
@@ -68,12 +79,12 @@ function recipeSearchText(recipe) {
   var r = recipe || {};
   var parts = [r.title || ''];
   parts = parts.concat(r.ingredients_display || [], r.ingredients_key || []);
-  return normalizeText(parts.join(' '));
+  return foldText(parts.join(' '));
 }
 
 /** Every whitespace-separated token must appear in the haystack. */
 function matchesQuery(recipe, query) {
-  var q = normalizeText(query);
+  var q = foldText(query);
   if (!q) return true;
   var hay = recipeSearchText(recipe);
   var tokens = q.split(' ').filter(Boolean);
@@ -308,6 +319,51 @@ function suggestedCreditParts(photo) {
   };
 }
 
+/**
+ * Credit for a recipe added from another site (recipe.source), or null for
+ * her own blog posts. { label, text: "Author / Site", url }.
+ */
+function sourceCreditParts(recipe) {
+  var s = recipe && recipe.source;
+  if (!s || typeof s !== 'object') return null;
+  var name = String(s.name || '').trim();
+  if (!name) return null;
+  var author = String(s.author || '').trim();
+  var url = String(s.url || '').trim();
+  return {
+    label: 'Recipe: ',
+    text: author ? author + ' / ' + name : name,
+    url: /^https?:\/\//i.test(url) ? url : ''
+  };
+}
+
+/** Button text: her blog posts are "posts", recipes from elsewhere are not. */
+function originalLinkLabel(recipe) {
+  return sourceCreditParts(recipe) ? 'View original recipe →' : 'View original post →';
+}
+
+/** Short facts shown under the title ("Makes 16", "Prep 30 min"). */
+function recipeDetails(recipe) {
+  var d = recipe && recipe.details;
+  return (Array.isArray(d) ? d : [])
+    .map(function (x) { return String(x === null || x === undefined ? '' : x).trim(); })
+    .filter(Boolean);
+}
+
+/**
+ * recipe.notes -> [{ kind: 'label' | 'text', text }]. A bare "Note 1" line
+ * is a label for the paragraphs under it; everything else is a paragraph.
+ */
+var NOTE_LABEL_RE = /^note\s*\d*\s*:?$/i;
+function noteBlocks(notes) {
+  return (Array.isArray(notes) ? notes : [])
+    .map(function (x) { return String(x === null || x === undefined ? '' : x).trim(); })
+    .filter(Boolean)
+    .map(function (t) {
+      return { kind: NOTE_LABEL_RE.test(t) ? 'label' : 'text', text: t.replace(/:$/, '') };
+    });
+}
+
 function hashString(str) {
   var s = String(str === null || str === undefined ? '' : str);
   var h = 5381;
@@ -407,6 +463,7 @@ if (typeof module !== 'undefined' && module.exports) {
     SORT_MODES: SORT_MODES,
     DEFAULT_SORT: DEFAULT_SORT,
     normalizeText: normalizeText,
+    foldText: foldText,
     toRelativeUrl: toRelativeUrl,
     dateValue: dateValue,
     formatDate: formatDate,
@@ -424,6 +481,10 @@ if (typeof module !== 'undefined' && module.exports) {
     compareByTitleAsc: compareByTitleAsc,
     compareByDateAsc: compareByDateAsc,
     suggestedCreditParts: suggestedCreditParts,
+    sourceCreditParts: sourceCreditParts,
+    originalLinkLabel: originalLinkLabel,
+    recipeDetails: recipeDetails,
+    noteBlocks: noteBlocks,
     placeholderFor: placeholderFor,
     hashString: hashString,
     ingredientPreview: ingredientPreview,
@@ -614,6 +675,21 @@ if (typeof document !== 'undefined') (function () {
     if (stepCount) meta.appendChild(el('span', { text: stepCount + (stepCount === 1 ? ' step' : ' steps') }));
     if (meta.childNodes.length) content.appendChild(meta);
 
+    var details = recipeDetails(recipe);
+    if (details.length) {
+      content.appendChild(el('div', { class: 'modal-meta modal-details' },
+        details.map(function (d) { return el('span', { text: d }); })));
+    }
+
+    var source = sourceCreditParts(recipe);
+    if (source) {
+      var sourceLine = el('p', { class: 'modal-credit modal-source' }, [el('span', { text: source.label })]);
+      sourceLine.appendChild(source.url
+        ? el('a', { href: source.url, target: '_blank', rel: 'noopener noreferrer', text: source.text })
+        : el('span', { text: source.text }));
+      content.appendChild(sourceLine);
+    }
+
     var credit = suggestedCreditParts(photo);
     if (credit) {
       var creditLine = el('p', { class: 'modal-credit' }, [el('span', { text: credit.label })]);
@@ -648,13 +724,21 @@ if (typeof document !== 'undefined') (function () {
       ]));
     }
 
+    var notes = noteBlocks(recipe.notes);
+    if (notes.length) {
+      content.appendChild(el('section', { class: 'modal-section modal-notes' },
+        [el('h3', { class: 'modal-h3', text: 'Notes' })].concat(notes.map(function (n) {
+          return el('p', { class: n.kind === 'label' ? 'note-label' : 'note-text', text: n.text });
+        }))));
+    }
+
     if (recipe.url) {
       content.appendChild(el('a', {
         class: 'btn btn--primary modal-original',
         href: recipe.url,
         target: '_blank',
         rel: 'noopener noreferrer',
-        text: 'View original post →'
+        text: originalLinkLabel(recipe)
       }));
     }
 
