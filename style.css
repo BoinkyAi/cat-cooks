@@ -880,3 +880,7 @@ a:hover { color: var(--terracotta); }
   background: var(--cream);
   text-decoration: underline;
 }
+
+/* "To try" section: recipes she wants to try, kept apart from her own */
+.to-try { margin: 8px 0 32px; scroll-margin-top: 16px; }
+.section-title { font-size: 1.6rem; margin: 0 0 14px; color: var(--ink); }

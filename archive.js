@@ -102,7 +102,7 @@ function sortArchive(list) {
  */
 function archiveList(recipes) {
   return sortArchive((Array.isArray(recipes) ? recipes : []).filter(function (r) {
-    return r && typeof r === 'object';
+    return r && typeof r === 'object' && r.to_try !== true;   // "To try" recipes are not hers
   }));
 }
 

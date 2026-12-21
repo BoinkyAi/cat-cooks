@@ -307,10 +307,35 @@ function thumbPath(recipe) {
   return id ? 'images/thumbs/' + id + '.jpg' : '';
 }
 
-/** Every recipe with a picture (own or suggested), newest first. */
+/**
+ * "To try" = recipes she wants to try (manual entries with "to_try": true).
+ * They live in their own section and never mix into her own recipe lists,
+ * counts, filters, photo grid or the archive.
+ */
+function isToTry(recipe) {
+  return !!(recipe && typeof recipe === 'object' && recipe.to_try === true);
+}
+
+/** { own: [...her recipes, input order], toTry: [...newest first] } */
+function splitToTry(recipes) {
+  var own = [];
+  var toTry = [];
+  (Array.isArray(recipes) ? recipes : []).forEach(function (r) {
+    if (!r || typeof r !== 'object') return;
+    (isToTry(r) ? toTry : own).push(r);
+  });
+  return { own: own, toTry: sortRecipes(toTry, 'newest') };
+}
+
+/** Where a recipe with no web page comes from ("Cookbook photo, p. 127"), or ''. */
+function fromLine(recipe) {
+  return (recipe && typeof recipe.from === 'string') ? recipe.from.trim() : '';
+}
+
+/** Every recipe with a picture (own or suggested), newest first. To-try recipes excluded. */
 function photoGridRecipes(recipes) {
   var list = (Array.isArray(recipes) ? recipes : []).filter(function (r) {
-    return r && typeof r === 'object' && thumbPath(r) && choosePhoto(r).kind !== 'placeholder';
+    return r && typeof r === 'object' && !isToTry(r) && thumbPath(r) && choosePhoto(r).kind !== 'placeholder';
   });
   return sortRecipes(list, 'newest');
 }
@@ -496,6 +521,9 @@ if (typeof module !== 'undefined' && module.exports) {
     choosePhoto: choosePhoto,
     thumbPath: thumbPath,
     photoGridRecipes: photoGridRecipes,
+    isToTry: isToTry,
+    splitToTry: splitToTry,
+    fromLine: fromLine,
     photoAltText: photoAltText,
     compareByIdAsc: compareByIdAsc,
     compareByTitleAsc: compareByTitleAsc,
@@ -525,6 +553,7 @@ if (typeof document !== 'undefined') (function () {
 
   var state = createState();
   var allRecipes = [];
+  var toTryRecipes = [];     // "To try" section, kept out of every list above
   var categoryGroups = {};   // { "Asian": ["Chinese", ...] } from the data file
   var visibleRecipes = [];
   var lastFocused = null;
@@ -626,6 +655,14 @@ if (typeof document !== 'undefined') (function () {
     tile.appendChild(el('span', { class: 'pg-cap', 'aria-hidden': 'true', text: title }));
     tile.addEventListener('click', function () { openModal(recipe, tile); });
     return tile;
+  }
+
+  function renderToTry() {
+    if (!dom.toTry || !dom.toTryGrid) return;
+    clear(dom.toTryGrid);
+    toTryRecipes.forEach(function (r) { dom.toTryGrid.appendChild(buildCard(r)); });
+    dom.toTry.hidden = toTryRecipes.length === 0;
+    if (dom.toTryLink) dom.toTryLink.hidden = toTryRecipes.length === 0;
   }
 
   function renderPhotoGrid() {
@@ -739,6 +776,12 @@ if (typeof document !== 'undefined') (function () {
         details.map(function (d) { return el('span', { text: d }); })));
     }
 
+    var from = fromLine(recipe);
+    if (from) {
+      content.appendChild(el('p', { class: 'modal-credit modal-from' },
+        [el('span', { text: 'From: ' }), el('span', { text: from })]));
+    }
+
     var source = sourceCreditParts(recipe);
     if (source) {
       var sourceLine = el('p', { class: 'modal-credit modal-source' }, [el('span', { text: source.label })]);
@@ -837,8 +880,11 @@ if (typeof document !== 'undefined') (function () {
   function findRecipeById(id) {
     var key = normalizeText(id);
     if (!key) return null;
-    for (var i = 0; i < allRecipes.length; i++) {
-      if (normalizeText(allRecipes[i].id) === key) return allRecipes[i];
+    var pools = [allRecipes, toTryRecipes];
+    for (var p = 0; p < pools.length; p++) {
+      for (var i = 0; i < pools[p].length; i++) {
+        if (normalizeText(pools[p][i].id) === key) return pools[p][i];
+      }
     }
     return null;
   }
@@ -1099,7 +1145,9 @@ if (typeof document !== 'undefined') (function () {
   /** Hand a parsed {generated, recipes} payload to the UI and draw it. */
   function applyData(data) {
     var recipes = (data && Array.isArray(data.recipes)) ? data.recipes : [];
-    allRecipes = recipes.filter(function (r) { return r && typeof r === 'object'; });
+    var split = splitToTry(recipes);
+    allRecipes = split.own;
+    toTryRecipes = split.toTry;
     categoryGroups = (data && data.category_groups && typeof data.category_groups === 'object')
       ? data.category_groups : {};
     dom.errorState.hidden = true;
@@ -1109,6 +1157,7 @@ if (typeof document !== 'undefined') (function () {
     }
     clear(dom.grid);
     renderPhotoGrid();
+    renderToTry();
     render();
     openFromHash();          // honour "index.html#<id>" from archive.html
   }
@@ -1169,6 +1218,9 @@ if (typeof document !== 'undefined') (function () {
       clearFilters: document.getElementById('clear-filters'),
       grid: document.getElementById('grid'),
       photoGrid: document.getElementById('photo-grid'),
+      toTry: document.getElementById('to-try'),
+      toTryGrid: document.getElementById('to-try-grid'),
+      toTryLink: document.getElementById('to-try-link'),
       emptyState: document.getElementById('empty-state'),
       emptyClear: document.getElementById('empty-clear'),
       errorState: document.getElementById('error-state'),
