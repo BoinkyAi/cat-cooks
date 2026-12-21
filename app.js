@@ -660,7 +660,8 @@ if (typeof document !== 'undefined') (function () {
   function renderToTry() {
     if (!dom.toTry || !dom.toTryGrid) return;
     clear(dom.toTryGrid);
-    toTryRecipes.forEach(function (r) { dom.toTryGrid.appendChild(buildCard(r)); });
+    // Same square photo tiles as the front-page grid; a tap opens the recipe.
+    toTryRecipes.forEach(function (r) { dom.toTryGrid.appendChild(buildPhotoTile(r)); });
     dom.toTry.hidden = toTryRecipes.length === 0;
     if (dom.toTryLink) dom.toTryLink.hidden = toTryRecipes.length === 0;
   }
