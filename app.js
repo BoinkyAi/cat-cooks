@@ -308,6 +308,18 @@ function thumbPath(recipe) {
 }
 
 /**
+ * Display-size copies made by make-thumbs.py: 'card' = images/cards/<id>.jpg (4:3),
+ * 'modal' = images/large/<id>.jpg (16:9). The original stays the fallback.
+ */
+function displayPath(recipe, variant) {
+  var id = (recipe && typeof recipe.id === 'string') ? recipe.id.trim() : '';
+  if (!id) return '';
+  if (variant === 'card') return 'images/cards/' + id + '.jpg';
+  if (variant === 'modal') return 'images/large/' + id + '.jpg';
+  return '';
+}
+
+/**
  * "To try" = recipes she wants to try (manual entries with "to_try": true).
  * They live in their own section and never mix into her own recipe lists,
  * counts, filters, photo grid or the archive.
@@ -520,6 +532,7 @@ if (typeof module !== 'undefined' && module.exports) {
     deriveIngredients: deriveIngredients,
     choosePhoto: choosePhoto,
     thumbPath: thumbPath,
+    displayPath: displayPath,
     photoGridRecipes: photoGridRecipes,
     isToTry: isToTry,
     splitToTry: splitToTry,
@@ -604,16 +617,18 @@ if (typeof document !== 'undefined') (function () {
       return wrap;
     }
 
+    var sized = displayPath(recipe, variant);
     var img = el('img', {
       class: 'media-img',
-      src: photo.src,
+      src: sized || photo.src,
       alt: photoAltText(recipe),
       loading: variant === 'card' ? 'lazy' : 'eager',
       decoding: 'async'
     });
 
-    // Broken file / 404 -> swap in the generated placeholder, drop the badge.
+    // Missing small copy -> the original; that broken too -> the generated placeholder.
     img.addEventListener('error', function onError() {
+      if (sized && img.getAttribute('src') !== photo.src) { img.setAttribute('src', photo.src); return; }
       img.removeEventListener('error', onError);
       clear(wrap);
       wrap.className = 'media media--' + variant + ' media--placeholder';
@@ -1174,6 +1189,11 @@ if (typeof document !== 'undefined') (function () {
    */
   function loadRecipes() {
     dom.grid.appendChild(buildSkeletons(6));
+
+    // The embedded copy (recipes-data.js) is already loaded and is built from the same
+    // recipes.json, so use it straight away: no second download before anything shows.
+    var embedded = embeddedData();
+    if (embedded) { applyData(embedded); return Promise.resolve(); }
 
     if (isFileProtocol() || typeof fetch !== 'function') {
       var offline = embeddedData();
