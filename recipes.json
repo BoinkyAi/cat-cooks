@@ -171,6 +171,132 @@
    "manual": true
   },
   {
+   "id": "english-muffins",
+   "title": "English Muffins",
+   "url": "https://preppykitchen.com/english-muffins/",
+   "date": "2026-12-21",
+   "categories": [
+    "Baking",
+    "Breakfast"
+   ],
+   "ingredients_display": [
+    "3/4 cup milk (180 ml)",
+    "1/2 cup water (120 ml)",
+    "2 tbsp granulated sugar",
+    "1 packet (1/4 oz, 7 g) active dry yeast",
+    "3 cups all-purpose flour (360 g)",
+    "1 tsp salt",
+    "3 tbsp butter, melted and cooled slightly (42 g)",
+    "1 large egg, room temperature",
+    "Cornmeal or semolina, for dusting"
+   ],
+   "ingredients_key": [
+    "butter",
+    "egg",
+    "milk",
+    "flour",
+    "yeast"
+   ],
+   "instructions": [
+    "Stir the milk, water and sugar together and warm to 110°F (the microwave works). Stir in the yeast and leave it 5 to 7 minutes, until foamy.",
+    "Meanwhile, whisk the flour and salt in the bowl of a stand mixer and fit the paddle.",
+    "Beat the egg and melted butter into the milk mixture, then pour it into the flour with the mixer on low. Turn it up to medium-high and mix about 7 minutes, until the dough is smooth and elastic and pulls away from the bowl.",
+    "Put the dough in an oiled bowl, cover, and let it double somewhere warm, about 1 hour (or refrigerate it overnight, see notes).",
+    "Turn the dough onto a floured counter, flour the top and pat it out to just under 1 inch thick. Line two baking sheets with parchment and dust them with cornmeal or semolina.",
+    "Cut rounds with a 2 1/2-inch cutter and move them to the sheets. Press the scraps together and cut again until the dough is used up. Cover loosely and let them puff in a warm spot, about 30 minutes.",
+    "Heat a large skillet over medium until you can feel the warmth a few inches above it, dust it with cornmeal and add 3 or 4 muffins. Cover, turn to medium-low and cook 6 to 8 minutes, until browned underneath and dry on top (lower the heat if they brown too fast). Flip and cook 6 to 8 minutes more.",
+    "Wipe out the old cornmeal, dust the pan again and cook the rest. A test muffin first helps you find the right heat."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/english-muffins.jpg",
+    "credit": "Sarah Stierch / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Harborview_Bistro_%26_Bar_-_January_2024_-_Sarah_Stierch_08.jpg",
+    "license": "CC BY 4.0"
+   },
+   "source": {
+    "name": "Preppy Kitchen",
+    "author": "John Kanell",
+    "url": "https://preppykitchen.com/english-muffins/"
+   },
+   "details": [
+    "Makes 14",
+    "Prep 20 min",
+    "Cook 25 min",
+    "Total 2 hr 15 min"
+   ],
+   "notes": [
+    "The skillet holds heat, so later batches usually need a lower setting to keep the bottoms from over-browning.",
+    "Overnight: refrigerate the dough as soon as it goes into the oiled bowl, up to 16 hours. Shape it straight from the fridge; the second rise can take up to 1 hour. If it more than doubled while chilling, knead it 3 or 4 times before pressing and cutting."
+   ],
+   "to_try": true,
+   "manual": true
+  },
+  {
+   "id": "homemade-breakfast-sausage",
+   "title": "Homemade Breakfast Sausage",
+   "url": "https://www.billyparisi.com/breakfast-sausage/",
+   "date": "2026-12-21",
+   "categories": [
+    "Breakfast",
+    "American"
+   ],
+   "ingredients_display": [
+    "1 lb boneless pork shoulder, or pre-ground pork",
+    "2 tsp minced fresh sage",
+    "2 tsp minced fresh thyme",
+    "1/2 tsp crushed red pepper flakes",
+    "1 tsp ground paprika",
+    "1/4 tsp ground nutmeg",
+    "2 garlic cloves, finely grated",
+    "1 1/2 tsp packed light brown sugar",
+    "1 1/2 tsp coarse salt",
+    "1/2 tsp ground black pepper",
+    "1 tbsp cooking oil"
+   ],
+   "ingredients_key": [
+    "sage",
+    "pork",
+    "nutmeg",
+    "garlic",
+    "thyme",
+    "paprika"
+   ],
+   "instructions": [
+    "Grinding your own: cut the pork shoulder off the bone into 1-inch chunks and chill them in the freezer or fridge for 15 to 20 minutes. With pre-ground pork, skip to step 3.",
+    "Grind the cold pork through the medium die into a bowl.",
+    "Add the sage, thyme, pepper flakes, paprika, nutmeg, garlic, brown sugar, salt and pepper and mix until evenly combined.",
+    "Fry a small piece, taste it, and adjust the seasoning.",
+    "Shape the mixture into patties 2 1/2 to 3 inches across.",
+    "Heat the oil in a non-stick or cast-iron skillet over medium heat and fry the patties 3 to 4 minutes per side, until browned and cooked through. Serve right away."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/homemade-breakfast-sausage.jpg",
+    "credit": "Daniel Schwen / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Breakfast_Sausage.jpg",
+    "license": "CC BY 3.0"
+   },
+   "source": {
+    "name": "Chef Billy Parisi",
+    "author": "",
+    "url": "https://www.billyparisi.com/breakfast-sausage/"
+   },
+   "details": [
+    "Serves 8",
+    "Prep 30 min",
+    "Cook 8 min"
+   ],
+   "notes": [
+    "Make ahead: keep the mixture covered in the fridge up to 3 days before cooking.",
+    "Keeps 5 days in the fridge and freezes up to 6 months, raw or cooked. Thaw in the fridge for a day.",
+    "Reheat cooked patties in a pan with 1 tsp oil over medium heat.",
+    "Dried herbs work at half the fresh amount. Onion, fennel seed, cayenne or maple syrup are good additions."
+   ],
+   "to_try": true,
+   "manual": true
+  },
+  {
    "id": "caneles-with-brandy-and-grand-marnier",
    "title": "Canelés with Brandy and Grand Marnier",
    "url": "https://www.reddit.com/r/Baking/comments/1fntt3s/after_years_of_trial_and_error_i_finally_perfect/lol1yow/",
