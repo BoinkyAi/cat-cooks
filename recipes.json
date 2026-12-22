@@ -15,6 +15,73 @@
  },
  "recipes": [
   {
+   "id": "xinjiang-cumin-lamb",
+   "title": "Xinjiang Cumin Lamb",
+   "url": "https://omnivorescookbook.com/cumin-lamb/",
+   "date": "2026-12-22",
+   "categories": [
+    "Asian",
+    "Chinese"
+   ],
+   "ingredients_display": [
+    "For the lamb:",
+    "1 lb lamb leg, cut into 2/3-inch (1.5 cm) cubes",
+    "1 tbsp soy sauce",
+    "1 tbsp Shaoxing wine (or dry sherry)",
+    "1/2 tsp salt",
+    "1/4 cup cornstarch",
+    "For the spice mix:",
+    "2 tbsp cumin powder",
+    "2 tsp Sichuan chili flakes (or Korean chili flakes)",
+    "1/2 tsp sugar",
+    "1/4 tsp freshly ground Sichuan peppercorns (optional)",
+    "For the stir-fry:",
+    "4 tbsp peanut oil (or vegetable oil)",
+    "1/2 cup dried Chinese chili peppers",
+    "1 small white onion, cut into large dice",
+    "1 thumb-size piece ginger, minced",
+    "5 cloves garlic, sliced",
+    "1 cup chopped cilantro",
+    "Toasted sesame seeds, for garnish (optional)"
+   ],
+   "ingredients_key": [
+    "lamb",
+    "cumin",
+    "shaoxing wine",
+    "soy sauce",
+    "sesame seed",
+    "cornstarch",
+    "garlic",
+    "ginger",
+    "onion",
+    "cilantro",
+    "chili"
+   ],
+   "instructions": [
+    "Toss the lamb with the soy sauce, Shaoxing wine and salt in a large bowl. Marinate 20 minutes at room temperature, or up to overnight in the fridge.",
+    "Stir the spice mix together in a small bowl.",
+    "When you are ready to cook, pour off any liquid from the lamb. Mix in the cornstarch a few tablespoons at a time until every piece is coated.",
+    "Heat 3 tbsp of the oil in a large skillet over medium-high heat. Spread the lamb out in one layer with tongs or chopsticks so no pieces overlap. Leave it alone about 1 minute, until golden underneath, then turn the pieces and cook 30 to 40 seconds more, until lightly golden but still a little pink inside. Move the lamb to a large plate.",
+    "Add the last 1 tbsp oil with the dried chili peppers, ginger and garlic and stir a few times until fragrant. Add the onion and cook about 1 minute, until it just starts to soften. Return the lamb, sprinkle the spice mix over it and stir at once to coat. Take the pan off the heat, taste a piece and add a little salt if needed.",
+    "Stir in the cilantro and turn everything out onto a plate right away. Serve hot as a main dish, topped with sesame seeds if using."
+   ],
+   "photos": [
+    "images/xinjiang-cumin-lamb-1.jpg"
+   ],
+   "suggested_photo": null,
+   "source": {
+    "name": "Omnivore's Cookbook",
+    "author": "Maggie Zhu",
+    "url": "https://omnivorescookbook.com/cumin-lamb/"
+   },
+   "details": [
+    "Serves 4",
+    "Prep 20 min",
+    "Cook 10 min"
+   ],
+   "manual": true
+  },
+  {
    "id": "fancy-red-lentil-stew",
    "title": "Fancy Red Lentil Stew",
    "url": "",
