@@ -15,6 +15,69 @@
  },
  "recipes": [
   {
+   "id": "thin-crispy-chocolate-chip-cookies",
+   "title": "Thin Crispy Chocolate Chip Cookies",
+   "url": "https://www.thegeneticchef.com/thin-crispy-chocolate-chip-cookies/",
+   "date": "2026-12-25",
+   "categories": [
+    "Dessert",
+    "Baking",
+    "American"
+   ],
+   "ingredients_display": [
+    "3/4 cup unsalted butter, melted and cooled (170 g)",
+    "3/4 cup light brown sugar (158 g)",
+    "1/4 cup sugar (50 g)",
+    "1 large egg",
+    "1 tsp vanilla",
+    "1 cup plus 2 tbsp flour (146 g)",
+    "1/2 tsp baking soda",
+    "3/4 tsp fine salt",
+    "1 1/2 cups chocolate chips",
+    "Maldon salt (optional)"
+   ],
+   "ingredients_key": [
+    "chocolate",
+    "butter",
+    "egg",
+    "flour",
+    "baking soda",
+    "vanilla"
+   ],
+   "instructions": [
+    "Heat the oven to 375°F and line two baking sheets with parchment.",
+    "Whisk the flour, baking soda and salt together in a bowl.",
+    "In a large bowl, whisk the melted butter with both sugars until smooth and a little paler. Add the egg and vanilla and whisk about 30 seconds more, just until combined. No mixer needed.",
+    "Switch to a spatula and stir in the flour mixture until combined, then fold in the chocolate chips.",
+    "Scoop the dough (the author uses a #30 scoop) onto the sheets, 6 per sheet and at least 2 inches apart, because they spread.",
+    "Bake 9 to 11 minutes, until the edges are golden and rippled and the middles are slightly puffed. Baked longer, they turn hard.",
+    "Sprinkle with a little Maldon salt as they come out of the oven, if using. Leave them on the sheet at least 5 minutes before moving them to a rack, or they bend and break.",
+    "Let the baking sheet cool before scooping the next batch onto it."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/thin-crispy-chocolate-chip-cookies.jpg",
+    "credit": "Erin Brierley / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Mom%27s_Chocolate_Chip_Cookies_(53202107056).jpg",
+    "license": "CC BY 2.0"
+   },
+   "source": {
+    "name": "The Genetic Chef",
+    "author": "Natalie Gregory",
+    "url": "https://www.thegeneticchef.com/thin-crispy-chocolate-chip-cookies/"
+   },
+   "details": [
+    "Makes 17",
+    "Prep 10 min",
+    "Bake 9 to 11 min"
+   ],
+   "notes": [
+    "The rippled edges come from the high ratio of butter to flour, so there is no need to bang the pan."
+   ],
+   "to_try": true,
+   "manual": true
+  },
+  {
    "id": "xinjiang-cumin-lamb",
    "title": "Xinjiang Cumin Lamb",
    "url": "https://omnivorescookbook.com/cumin-lamb/",
