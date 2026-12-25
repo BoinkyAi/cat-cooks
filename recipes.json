@@ -258,13 +258,10 @@
     "Sprinkle with a little Maldon salt as they come out of the oven, if using. Leave them on the sheet at least 5 minutes before moving them to a rack, or they bend and break.",
     "Let the baking sheet cool before scooping the next batch onto it."
    ],
-   "photos": [],
-   "suggested_photo": {
-    "file": "images/suggested/thin-crispy-chocolate-chip-cookies.jpg",
-    "credit": "Erin Brierley / Wikimedia Commons",
-    "source_url": "https://commons.wikimedia.org/wiki/File:Mom%27s_Chocolate_Chip_Cookies_(53202107056).jpg",
-    "license": "CC BY 2.0"
-   },
+   "photos": [
+    "images/thin-crispy-chocolate-chip-cookies-1.jpg"
+   ],
+   "suggested_photo": null,
    "source": {
     "name": "The Genetic Chef",
     "author": "Natalie Gregory",
@@ -278,7 +275,6 @@
    "notes": [
     "The rippled edges come from the high ratio of butter to flour, so there is no need to bang the pan."
    ],
-   "to_try": true,
    "manual": true
   },
   {
