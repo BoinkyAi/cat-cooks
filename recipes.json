@@ -15,6 +15,154 @@
  },
  "recipes": [
   {
+   "id": "bolo-bao-cookies",
+   "title": "Bolo Bao Cookies",
+   "url": "https://rachelloaf.com/bolobao-cookies/",
+   "date": "2026-12-25",
+   "categories": [
+    "Asian",
+    "Chinese",
+    "Dessert",
+    "Baking"
+   ],
+   "ingredients_display": [
+    "For the topping:",
+    "60 g unsalted butter, cold",
+    "60 g granulated sugar",
+    "1 tbsp Bird's custard powder (see notes)",
+    "3/4 tsp baking powder",
+    "120 g all-purpose flour",
+    "1/2 tsp Diamond brand kosher salt (use half for table salt)",
+    "2 egg yolks",
+    "1/8 tsp almond extract",
+    "For the cookie dough:",
+    "50 g brown sugar",
+    "250 g granulated sugar",
+    "1 tsp Diamond brand kosher salt (use half for table salt)",
+    "225 g butter",
+    "1 tsp baking soda",
+    "1/4 tsp baking powder",
+    "1 egg, cold (straight from the fridge)",
+    "1/4 tsp vanilla extract",
+    "1/8 tsp almond extract",
+    "250 g bread flour",
+    "1 tbsp dry milk powder",
+    "4 salted duck egg yolks (optional, see notes)",
+    "For the egg wash:",
+    "1 egg yolk",
+    "1 tsp water",
+    "Pinch of salt"
+   ],
+   "ingredients_key": [
+    "butter",
+    "egg",
+    "milk",
+    "flour",
+    "baking powder",
+    "baking soda",
+    "vanilla"
+   ],
+   "instructions": [
+    "Topping: put the sugar, custard powder, baking powder, cold butter and salt in a food processor and blitz about 1 minute. Add the flour and blitz again until the butter disappears and no chunks are left.",
+    "Add the egg yolks and almond extract and process just until the mixture comes together like wet sand. It should clump when you press it.",
+    "Line a baking sheet with parchment. Squeeze about 1 1/2 tbsp of topping firmly into a rough ball, set it on the parchment and press it with the heel of your hand into a disc about 2 1/2 inches across, a little thinner at the edges than in the middle. Leave the discs bumpy with uneven edges, which is what gives the crackled bolo look. Make 12, cover with parchment or plastic and chill them while you make the dough.",
+    "Heat the oven to 350°F.",
+    "Gently whisk both sugars and the salt in a medium heatproof bowl and keep it within reach.",
+    "Brown the butter in a medium, light-colored pan over medium heat: once it melts, stir constantly with a heatproof spatula, scraping the bottom, until brown bits appear. It can burn quickly, so the moment the solids turn light brown, pour it over the sugar mixture.",
+    "Whisk carefully so the hot butter does not splash. When it comes together, add the milk powder, baking soda and baking powder and whisk well.",
+    "Whisk in the egg, vanilla and almond extract, and the mixture will start to thicken. Leave it at room temperature 10 to 15 minutes, until it is almost too thick to whisk. In warm weather this takes longer and the fridge can help, but don't let it set firm; it should still be mixable.",
+    "Stir to loosen it, then gently fold in the bread flour. Once the flour is moistened, mix until fully combined. The dough may feel a little dry; keep mixing until it comes together. If using salted duck egg yolks, crumble them in with your fingertips toward the end of adding the flour and stir them through.",
+    "Roll egg-sized balls of dough (the author uses about a 2 tbsp scoop) until smooth and set them 3 inches apart on a parchment-lined baking sheet.",
+    "For the egg wash, mix the egg yolk, water and salt in a small dish until smooth. If your yolks are more yellow than orange, a tiny dot of orange or red food coloring gives the cookies more color.",
+    "Take the topping discs out of the fridge and brush each one well with egg wash, working quickly so they stay cold. Slide a disc onto each dough ball with a bench scraper or a stiff metal spatula, or cut the parchment around each disc and slide it across. The discs stay stiff and sit on top like a hat, with some overhang.",
+    "Brush the top of each topping with egg wash. Bake 12 minutes at 350°F, taking the tray out at about 8 minutes to drop it once onto the counter from about 6 inches, then putting it straight back.",
+    "Optional: turn on the broiler at 450°F and broil 2 to 3 minutes, until the topping starts to brown, turning the pan as needed so every cookie gets some color. The oven door can stay open. Or skip the broiler and bake 3 to 5 minutes more at 350°F, until golden at the edges; the topping will stay paler.",
+    "Leave the cookies on the tray 5 minutes, then move them to a rack to cool. They are best completely cool, once the topping has firmed up."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/bolo-bao-cookies.jpg",
+    "credit": "Party Lin / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Pineapple_buns.jpg",
+    "license": "CC BY 2.0"
+   },
+   "source": {
+    "name": "Rachel Loaf",
+    "author": "",
+    "url": "https://rachelloaf.com/bolobao-cookies/"
+   },
+   "details": [
+    "Makes 12 large cookies",
+    "Prep 1 hr 30 min",
+    "Cook 15 min"
+   ],
+   "notes": [
+    "Bird's custard powder is sold on Amazon and at Cost Plus World Market. Without it, use 1 tbsp cornstarch plus 1/4 tsp vanilla extract.",
+    "Salted duck egg yolks are sold at Chinese markets. Buy the vacuum-sealed yolks from the egg section, not whole salted duck eggs, which are hard to separate. They add a rich, salty flavor that can be an acquired taste.",
+    "Brushing the topping discs with egg wash before or after sliding them onto the dough both work.",
+    "Equipment: food processor and bench scraper.",
+    "Keep cooled cookies in an airtight container at room temperature for 3 to 5 days."
+   ],
+   "to_try": true,
+   "manual": true
+  },
+  {
+   "id": "rippled-brown-butter-chocolate-chip-cookies",
+   "title": "Rippled Brown Butter Chocolate Chip Cookies",
+   "url": "",
+   "date": "2026-12-25",
+   "categories": [
+    "Dessert",
+    "Baking",
+    "American"
+   ],
+   "ingredients_display": [
+    "340 g brown butter (brown 20% more butter than this, then weigh out exactly 340 g after browning)",
+    "100 g sugar",
+    "316 g dark brown sugar",
+    "2 eggs, room temperature",
+    "2 tsp vanilla",
+    "300 g all-purpose flour",
+    "1 tsp salt",
+    "1 tsp baking soda",
+    "284 g 62% dark chocolate, chopped thin (helps the cookies spread)",
+    "Flake salt, for finishing"
+   ],
+   "ingredients_key": [
+    "butter",
+    "chocolate",
+    "egg",
+    "flour",
+    "baking soda",
+    "vanilla"
+   ],
+   "instructions": [
+    "Brown 408 g butter, which is 20% more than you need, then weigh it after browning and use exactly 340 g.",
+    "Mix the brown butter with the sugar and dark brown sugar, then mix in the eggs and vanilla.",
+    "Add the flour, salt and baking soda and mix until combined.",
+    "Fold in the chopped chocolate. Cutting it thin helps the cookies spread.",
+    "Cover the dough and refrigerate at least 4 hours, or overnight.",
+    "Heat the oven to 395°F. Scoop the dough into 75 g balls (about 14) and set them on lined baking sheets with room to spread.",
+    "Bake 10 to 12 minutes. There is no need to drop or bang the pan; the ripples form on their own.",
+    "Sprinkle with flake salt as soon as they come out of the oven."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/rippled-brown-butter-chocolate-chip-cookies.jpg",
+    "credit": "Sarah Stierch / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Stemple_Creek_Ranch_-_August_2024_-_Sarah_Stierch_34.jpg",
+    "license": "CC0"
+   },
+   "details": [
+    "Makes 14 (75 g each)",
+    "Chill 4 hr to overnight",
+    "Bake 10 to 12 min"
+   ],
+   "from": "Instagram post by stevevoy",
+   "to_try": true,
+   "manual": true
+  },
+  {
    "id": "milk-chocolate-florentine-cookies",
    "title": "Milk Chocolate Florentine Cookies (Lace Cookies)",
    "url": "",
