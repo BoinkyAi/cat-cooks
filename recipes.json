@@ -134,6 +134,70 @@
    "manual": true
   },
   {
+   "id": "french-baguettes",
+   "title": "French Baguettes",
+   "url": "https://erinscozykitchen.com/recipe/french-baguettes/",
+   "date": "2026-12-25",
+   "categories": [
+    "Baking"
+   ],
+   "ingredients_display": [
+    "For the dough:",
+    "515 g King Arthur bread flour",
+    "440 g water, temperature calculated (350 g autolyse + 10 g mixing + 80 g bassinage)",
+    "10 g salt",
+    "3 g instant dry yeast",
+    "For baking:",
+    "Bread flour and rice flour, mixed 50/50, for dusting the couche",
+    "3/4 cup boiling water, for steam"
+   ],
+   "ingredients_key": [
+    "flour",
+    "yeast",
+    "water"
+   ],
+   "instructions": [
+    "Mix the flour with 350 g of the water in the mixer bowl until no dry flour is left. Cover and let it rest 1 hour.",
+    "Add the salt, the yeast and 10 g of water and mix on low speed until combined.",
+    "Raise the mixer speed and add the last 80 g of water a little at a time, letting each addition soak in before the next. Keep mixing until the dough is strong and passes the windowpane test. Aim for a dough temperature of 75°F.",
+    "Move the dough to a lightly oiled container. Let it rest 30 minutes, give it one set of stretch and folds, turn it fold side down and let it rest 30 minutes more.",
+    "Lay out the couche and dust it with the bread flour and rice flour mix. Heat the oven to 500°F with the baking stone and the lava rocks or cast iron skillet inside.",
+    "Divide the dough into 3 pieces, about 320 g each. Preshape each into a rough batard: fold the top and bottom edges about two thirds of the way over like a letter, fold it in half along the middle and seal. Cover and rest 20 minutes.",
+    "Turn a piece smooth side down, flatten it and stretch it longer. Fold the top edge two thirds of the way down and press, turn the dough around and do the same from the other side, then seal the seam. Roll from the middle out to the ends to lengthen it and taper both ends. Repeat with the other two.",
+    "Set the baguettes seam side up on the couche, cover and proof about 45 minutes, until a gentle poke leaves a slight dent that slowly fills back in.",
+    "Use the flipping board to move each baguette, seam side down, onto parchment on the peel, evenly spaced. If the dough feels soft, put it in the fridge for about 15 minutes. Score each baguette with one quick cut down its length, holding the lame at 45 degrees.",
+    "Slide the baguettes on their parchment onto the stone, pour the boiling water onto the lava rocks or into the skillet straight away and close the door. Bake 10 minutes at 485°F with the steam.",
+    "Open the door briefly to let the steam out, lower the oven to 450°F and bake about 10 minutes more, until well browned.",
+    "Cool on a wire rack 20 to 30 minutes before cutting. Crackling while they cool is a good sign."
+   ],
+   "photos": [],
+   "suggested_photo": {
+    "file": "images/suggested/french-baguettes.jpg",
+    "credit": "Rebecca Siegel / Wikimedia Commons",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Bagietki-03.jpg",
+    "license": "CC BY 2.0"
+   },
+   "source": {
+    "name": "Erin's Cozy Kitchen",
+    "author": "",
+    "url": "https://erinscozykitchen.com/recipe/french-baguettes/"
+   },
+   "details": [
+    "Makes 3",
+    "Bake about 20 min",
+    "Total about 4 1/2 hr"
+   ],
+   "notes": [
+    "Water temperature: the author picks it so the mixed dough ends up at about 75°F. Her formula is in her Sourdough Ciabatta post.",
+    "Convection oven: turn the oven off just before loading, load, pour the boiling water over the lava rocks and close the door. Bake 8 minutes with the oven off, open the door briefly, then turn it on at 485°F and bake about 10 minutes more, until well browned. Every convection oven is different.",
+    "Equipment: couche or linen cloth, flipping board, parchment, baking stone, pizza or bread peel, lava rocks or a cast iron skillet, and a lame for scoring.",
+    "Best within a few hours of baking, as the crust softens overnight. Freeze in an airtight bag up to 1 month and reheat from frozen at 350°F for 10 to 12 minutes.",
+    "All-purpose flour is untested here and would need less water."
+   ],
+   "to_try": true,
+   "manual": true
+  },
+  {
    "id": "xinjiang-cumin-lamb",
    "title": "Xinjiang Cumin Lamb",
    "url": "https://omnivorescookbook.com/cumin-lamb/",
